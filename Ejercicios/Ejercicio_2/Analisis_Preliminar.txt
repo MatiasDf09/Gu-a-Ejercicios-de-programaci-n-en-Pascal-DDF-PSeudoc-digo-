@@ -1,0 +1,31 @@
+EJERCICIO 2 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que halle la media aritmética de los valores x, y, z.
+  Debe visualizarse tanto los valores ingresados como el promedio como salida.
+
+
+Datos de Entrada
+----------------
+  - x (REAL): primer valor ingresado por el usuario
+  - y (REAL): segundo valor ingresado por el usuario
+  - z (REAL): tercer valor ingresado por el usuario
+
+
+Info de salida
+--------------
+  - Los tres valores ingresados (x, y, z)
+  - La media aritmética: (x + y + z) / 3
+
+
+Proceso
+-------
+  1. Solicitar e ingresar x, y y z
+  2. Calcular la media: media = (x + y + z) / 3
+  3. Mostrar x, y, z y la media obtenida
+
+
+VARS
+----
+  x, y, z, media : REAL

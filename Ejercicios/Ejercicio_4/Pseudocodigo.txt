@@ -1,0 +1,21 @@
+EJERCICIO 4 - Pseudocódigo
+==========================
+
+variables
+  numero, cuadrado, cubo como REAL
+
+INICIO
+    Escribir("=== Ejercicio 4: Cuadrado y cubo ===")
+    Escribir("Ingrese un número: ")
+    Leer numero
+
+    cuadrado = numero * numero
+    cubo = numero * numero * numero
+
+    Escribir("Número ingresado: ", numero)
+    Escribir("Cuadrado (n²):     ", cuadrado)
+    Escribir("Cubo (n³):         ", cubo)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

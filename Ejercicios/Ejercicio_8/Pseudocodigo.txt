@@ -1,0 +1,24 @@
+EJERCICIO 8 - Pseudocódigo
+==========================
+
+variables
+  numero, resto como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 8: Par o impar ===")
+    Escribir("Ingrese un numero entero: ")
+    Leer numero
+
+    resto = numero MOD 2
+
+    Escribir("Numero ingresado: ", numero)
+
+    SI resto = 0 ENTONCES
+        Escribir("El numero ", numero, " es PAR")
+    SINO
+        Escribir("El numero ", numero, " es IMPAR")
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

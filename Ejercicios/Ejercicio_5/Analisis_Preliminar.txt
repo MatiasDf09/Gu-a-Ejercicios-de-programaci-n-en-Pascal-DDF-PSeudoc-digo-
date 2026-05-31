@@ -1,0 +1,33 @@
+EJERCICIO 5 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Calcular la superficie de un trapecio ingresando la longitud de
+  ambas bases y la altura.
+
+  Fórmula: Superficie = ((Base Mayor + Base Menor) / 2) × Altura
+
+
+Datos de Entrada
+----------------
+  - baseMayor (REAL): longitud de la base mayor
+  - baseMenor (REAL): longitud de la base menor
+  - altura (REAL): altura del trapecio
+
+
+Info de salida
+--------------
+  - Los valores ingresados (base mayor, base menor, altura)
+  - La superficie calculada
+
+
+Proceso
+-------
+  1. Solicitar e ingresar baseMayor, baseMenor y altura
+  2. Calcular superficie = ((baseMayor + baseMenor) / 2) * altura
+  3. Mostrar los datos ingresados y la superficie
+
+
+VARS
+----
+  baseMayor, baseMenor, altura, superficie : REAL

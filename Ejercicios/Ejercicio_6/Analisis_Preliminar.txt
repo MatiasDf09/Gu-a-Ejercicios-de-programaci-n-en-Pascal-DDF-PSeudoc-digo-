@@ -1,0 +1,32 @@
+EJERCICIO 6 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Ingresar 2 valores y determinar cuál es el mayor.
+
+
+Datos de Entrada
+----------------
+  - valor1 (REAL): primer valor ingresado por el usuario
+  - valor2 (REAL): segundo valor ingresado por el usuario
+
+
+Info de salida
+--------------
+  - Los dos valores ingresados
+  - Mensaje indicando cuál es el mayor, o si ambos son iguales
+
+
+Proceso
+-------
+  1. Solicitar e ingresar valor1 y valor2
+  2. Comparar ambos valores:
+     - Si valor1 > valor2 → valor1 es el mayor
+     - Si valor2 > valor1 → valor2 es el mayor
+     - Si valor1 = valor2 → ambos son iguales
+  3. Mostrar el resultado de la comparación
+
+
+VARS
+----
+  valor1, valor2 : REAL

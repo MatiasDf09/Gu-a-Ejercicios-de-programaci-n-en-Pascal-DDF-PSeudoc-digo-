@@ -1,0 +1,27 @@
+EJERCICIO 1 - Pseudocódigo
+==========================
+
+variables
+  num1, num2 como REAL
+
+INICIO
+    Escribir("=== Operaciones aritméticas básicas ===")
+    Escribir("Ingrese el primer número: ")
+    Leer num1
+    Escribir("Ingrese el segundo número: ")
+    Leer num2
+
+    Escribir("Resultados:")
+    Escribir("  Suma:           ", num1 + num2)
+    Escribir("  Resta:          ", num1 - num2)
+    Escribir("  Multiplicación: ", num1 * num2)
+
+    SI num2 = 0 ENTONCES
+        Escribir("  División:       ERROR - No se puede dividir por cero")
+    SINO
+        Escribir("  División:       ", num1 / num2)
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

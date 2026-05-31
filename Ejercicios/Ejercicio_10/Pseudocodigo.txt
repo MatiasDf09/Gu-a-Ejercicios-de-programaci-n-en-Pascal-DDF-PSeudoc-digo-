@@ -1,0 +1,46 @@
+EJERCICIO 10 - Pseudocódigo
+===========================
+
+variables
+  numero como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 10: Dia de la semana (SI-ENTONCES) ===")
+    Escribir("Ingrese un numero (1=Lunes ... 7=Domingo): ")
+    Leer numero
+
+    Escribir("Numero ingresado: ", numero)
+
+    SI numero = 1 ENTONCES
+        Escribir("Corresponde al dia: LUNES")
+    SINO
+        SI numero = 2 ENTONCES
+            Escribir("Corresponde al dia: MARTES")
+        SINO
+            SI numero = 3 ENTONCES
+                Escribir("Corresponde al dia: MIERCOLES")
+            SINO
+                SI numero = 4 ENTONCES
+                    Escribir("Corresponde al dia: JUEVES")
+                SINO
+                    SI numero = 5 ENTONCES
+                        Escribir("Corresponde al dia: VIERNES")
+                    SINO
+                        SI numero = 6 ENTONCES
+                            Escribir("Corresponde al dia: SABADO")
+                        SINO
+                            SI numero = 7 ENTONCES
+                                Escribir("Corresponde al dia: DOMINGO")
+                            SINO
+                                Escribir("Numero invalido. Debe ser entre 1 y 7")
+                            FINSI
+                        FINSI
+                    FINSI
+                FINSI
+            FINSI
+        FINSI
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

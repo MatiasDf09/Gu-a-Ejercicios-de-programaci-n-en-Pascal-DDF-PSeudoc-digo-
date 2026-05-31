@@ -1,0 +1,10 @@
+# Archivos compilados de Pascal (no subir segun consigna)
+*.exe
+*.o
+*.ppu
+*.dcu
+*.compiled
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini

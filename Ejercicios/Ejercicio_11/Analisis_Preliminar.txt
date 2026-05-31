@@ -1,0 +1,38 @@
+EJERCICIO 11 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Ingresar un número y determinar a qué día de la semana corresponde.
+  Utilizar SEGÚN-CASO.
+
+  Convención del número ingresado:
+  1 = Lunes | 2 = Martes | 3 = Miercoles | 4 = Jueves
+  5 = Viernes | 6 = Sabado | 7 = Domingo
+
+
+Datos de Entrada
+----------------
+  - numero (ENTERO): número del día (1 a 7)
+
+
+Info de salida
+--------------
+  - El número ingresado
+  - Nombre del día de la semana correspondiente
+  - Mensaje de error si el número no está entre 1 y 7
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número
+  2. Evaluar numero con SEGÚN-CASO:
+     - Caso 1 → Lunes
+     - Caso 2 → Martes
+     - ... hasta caso 7 → Domingo
+     - Caso contrario (otro) → número inválido
+  3. Mostrar el resultado
+
+
+VARS
+----
+  numero : ENTERO

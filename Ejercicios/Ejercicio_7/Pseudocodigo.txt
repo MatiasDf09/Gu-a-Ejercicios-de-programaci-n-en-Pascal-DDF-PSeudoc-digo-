@@ -1,0 +1,26 @@
+EJERCICIO 7 - Pseudocódigo
+==========================
+
+variables
+  edad como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 7: Clasificación por edad ===")
+    Escribir("Ingrese la edad: ")
+    Leer edad
+
+    Escribir("Edad ingresada: ", edad)
+
+    SI edad <= 12 ENTONCES
+        Escribir("Es un niño")
+    SINO
+        SI edad <= 20 ENTONCES
+            Escribir("Es un adolescente")
+        SINO
+            Escribir("Es un adulto")
+        FINSI
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

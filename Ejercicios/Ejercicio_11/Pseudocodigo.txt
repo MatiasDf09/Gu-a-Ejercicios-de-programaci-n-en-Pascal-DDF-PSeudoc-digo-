@@ -1,0 +1,35 @@
+EJERCICIO 11 - Pseudocódigo
+===========================
+
+variables
+  numero como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 11: Dia de la semana (SEGUN-CASO) ===")
+    Escribir("Ingrese un numero (1=Lunes ... 7=Domingo): ")
+    Leer numero
+
+    Escribir("Numero ingresado: ", numero)
+
+    SEGUN numero HACER
+        CASO 1:
+            Escribir("Corresponde al dia: LUNES")
+        CASO 2:
+            Escribir("Corresponde al dia: MARTES")
+        CASO 3:
+            Escribir("Corresponde al dia: MIERCOLES")
+        CASO 4:
+            Escribir("Corresponde al dia: JUEVES")
+        CASO 5:
+            Escribir("Corresponde al dia: VIERNES")
+        CASO 6:
+            Escribir("Corresponde al dia: SABADO")
+        CASO 7:
+            Escribir("Corresponde al dia: DOMINGO")
+        OTRO:
+            Escribir("Numero invalido. Debe ser entre 1 y 7")
+    FINSEGUN
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

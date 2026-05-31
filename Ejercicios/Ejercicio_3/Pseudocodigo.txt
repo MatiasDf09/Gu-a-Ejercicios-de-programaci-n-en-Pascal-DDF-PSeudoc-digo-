@@ -1,0 +1,24 @@
+EJERCICIO 3 - Pseudocódigo
+==========================
+
+variables
+  numero como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 3: Positivo, negativo o neutro ===")
+    Escribir("Ingrese un número entero: ")
+    Leer numero
+
+    SI numero > 0 ENTONCES
+        Escribir("El número ", numero, " es POSITIVO")
+    SINO
+        SI numero < 0 ENTONCES
+            Escribir("El número ", numero, " es NEGATIVO")
+        SINO
+            Escribir("El número ", numero, " es NEUTRO")
+        FINSI
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

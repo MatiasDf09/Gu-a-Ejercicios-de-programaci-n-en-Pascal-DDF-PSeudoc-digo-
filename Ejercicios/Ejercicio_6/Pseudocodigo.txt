@@ -1,0 +1,29 @@
+EJERCICIO 6 - Pseudocódigo
+==========================
+
+variables
+  valor1, valor2 como REAL
+
+INICIO
+    Escribir("=== Ejercicio 6: Determinar el mayor ===")
+    Escribir("Ingrese el primer valor: ")
+    Leer valor1
+    Escribir("Ingrese el segundo valor: ")
+    Leer valor2
+
+    Escribir("Valor 1: ", valor1)
+    Escribir("Valor 2: ", valor2)
+
+    SI valor1 > valor2 ENTONCES
+        Escribir("El mayor es: ", valor1)
+    SINO
+        SI valor2 > valor1 ENTONCES
+            Escribir("El mayor es: ", valor2)
+        SINO
+            Escribir("Ambos valores son iguales")
+        FINSI
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

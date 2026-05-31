@@ -1,0 +1,42 @@
+EJERCICIO 9 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Recibir el salario bruto de un empleado y calcular su descuento
+  de Obra Social según su nivel salarial.
+
+  Supuesto adoptado (la guía no detalla porcentajes):
+  - Todos los salarios aplican un descuento del 25% para Obra Social.
+  - Ejemplo de prueba: salario bruto = $500.000
+
+
+Datos de Entrada
+----------------
+  - salarioBruto (REAL): salario bruto del empleado
+
+
+Constantes
+----------
+  - PORCENTAJE_OBRA_SOCIAL = 25  (por ciento)
+
+
+Info de salida
+--------------
+  - Salario bruto ingresado
+  - Porcentaje de descuento aplicado
+  - Monto del descuento de Obra Social
+  - Salario neto (bruto - descuento)
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el salario bruto
+  2. Calcular descuento = salarioBruto * (PORCENTAJE_OBRA_SOCIAL / 100)
+  3. Calcular salarioNeto = salarioBruto - descuento
+  4. Mostrar bruto, porcentaje, descuento y neto
+
+
+VARS
+----
+  salarioBruto, descuento, salarioNeto : REAL
+  PORCENTAJE_OBRA_SOCIAL : REAL (constante 25)

@@ -1,0 +1,38 @@
+EJERCICIO 10 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Ingresar un número y determinar a qué día de la semana corresponde.
+  Utilizar SI-ENTONCES.
+
+  Convención del número ingresado:
+  1 = Lunes | 2 = Martes | 3 = Miercoles | 4 = Jueves
+  5 = Viernes | 6 = Sabado | 7 = Domingo
+
+
+Datos de Entrada
+----------------
+  - numero (ENTERO): número del día (1 a 7)
+
+
+Info de salida
+--------------
+  - El número ingresado
+  - Nombre del día de la semana correspondiente
+  - Mensaje de error si el número no está entre 1 y 7
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número
+  2. Comparar con SI-ENTONCES (estructura encadenada):
+     - Si numero = 1 → Lunes
+     - Si numero = 2 → Martes
+     - ... hasta numero = 7 → Domingo
+     - Si no coincide → número inválido
+  3. Mostrar el resultado
+
+
+VARS
+----
+  numero : ENTERO

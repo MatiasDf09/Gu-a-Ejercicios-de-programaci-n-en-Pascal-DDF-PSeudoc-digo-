@@ -1,0 +1,34 @@
+EJERCICIO 1 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que realice las 4 operaciones aritméticas básicas.
+  Verificar la división por cero.
+
+
+Datos de Entrada
+----------------
+  - num1 (REAL): primer número ingresado por el usuario
+  - num2 (REAL): segundo número ingresado por el usuario
+
+
+Info de salida
+--------------
+  - Resultado de la suma (num1 + num2)
+  - Resultado de la resta (num1 - num2)
+  - Resultado de la multiplicación (num1 * num2)
+  - Resultado de la división (num1 / num2), o mensaje de error si num2 = 0
+
+
+Proceso
+-------
+  1. Solicitar e ingresar num1 y num2
+  2. Calcular y mostrar suma, resta y multiplicación
+  3. Verificar si num2 es igual a cero
+     - Si num2 = 0: mostrar mensaje de error (no se puede dividir)
+     - Si num2 <> 0: calcular y mostrar la división
+
+
+VARS
+----
+  num1, num2 : REAL

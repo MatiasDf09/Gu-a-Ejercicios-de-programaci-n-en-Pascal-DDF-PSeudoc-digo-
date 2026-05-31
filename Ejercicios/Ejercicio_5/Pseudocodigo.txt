@@ -1,0 +1,25 @@
+EJERCICIO 5 - Pseudocódigo
+==========================
+
+variables
+  baseMayor, baseMenor, altura, superficie como REAL
+
+INICIO
+    Escribir("=== Ejercicio 5: Superficie del trapecio ===")
+    Escribir("Ingrese la base mayor: ")
+    Leer baseMayor
+    Escribir("Ingrese la base menor: ")
+    Leer baseMenor
+    Escribir("Ingrese la altura: ")
+    Leer altura
+
+    superficie = ((baseMayor + baseMenor) / 2) * altura
+
+    Escribir("Base mayor: ", baseMayor)
+    Escribir("Base menor: ", baseMenor)
+    Escribir("Altura: ", altura)
+    Escribir("Superficie: ", superficie)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

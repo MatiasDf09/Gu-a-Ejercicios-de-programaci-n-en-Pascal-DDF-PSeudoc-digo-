@@ -1,0 +1,30 @@
+EJERCICIO 8 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Determinar si un número es PAR o IMPAR.
+
+
+Datos de Entrada
+----------------
+  - numero (ENTERO): valor ingresado por el usuario
+
+
+Info de salida
+--------------
+  - El número ingresado
+  - Mensaje indicando si es PAR o IMPAR
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número
+  2. Calcular el resto de la división entre 2 (numero MOD 2)
+  3. Si el resto es 0 → el número es PAR
+     Si el resto es distinto de 0 → el número es IMPAR
+  4. Mostrar el resultado
+
+
+VARS
+----
+  numero, resto : ENTERO

@@ -1,0 +1,30 @@
+EJERCICIO 3 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Ingresar un entero y determinar si es positivo, negativo o neutro.
+
+
+Datos de Entrada
+----------------
+  - numero (ENTERO): valor entero ingresado por el usuario
+
+
+Info de salida
+--------------
+  - Mensaje que indique si el número es positivo, negativo o neutro
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el entero
+  2. Comparar el valor con cero:
+     - Si numero > 0  → es positivo
+     - Si numero < 0  → es negativo
+     - Si numero = 0  → es neutro
+  3. Mostrar el mensaje correspondiente
+
+
+VARS
+----
+  numero : ENTERO

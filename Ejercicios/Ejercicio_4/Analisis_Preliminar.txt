@@ -1,0 +1,30 @@
+EJERCICIO 4 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Calcular el cuadrado y el cubo de un número ingresado.
+
+
+Datos de Entrada
+----------------
+  - numero (REAL): valor ingresado por el usuario
+
+
+Info de salida
+--------------
+  - El número ingresado
+  - Su cuadrado (numero²)
+  - Su cubo (numero³)
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número
+  2. Calcular cuadrado = numero * numero
+  3. Calcular cubo = numero * numero * numero
+  4. Mostrar el número, el cuadrado y el cubo
+
+
+VARS
+----
+  numero, cuadrado, cubo : REAL

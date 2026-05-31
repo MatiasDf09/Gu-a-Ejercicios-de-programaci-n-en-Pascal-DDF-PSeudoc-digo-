@@ -1,0 +1,26 @@
+EJERCICIO 2 - Pseudocódigo
+==========================
+
+variables
+  x, y, z, media como REAL
+
+INICIO
+    Escribir("=== Ejercicio 2: Media aritmética ===")
+    Escribir("Ingrese el valor de x: ")
+    Leer x
+    Escribir("Ingrese el valor de y: ")
+    Leer y
+    Escribir("Ingrese el valor de z: ")
+    Leer z
+
+    media = (x + y + z) / 3
+
+    Escribir("Valores ingresados:")
+    Escribir("  x = ", x)
+    Escribir("  y = ", y)
+    Escribir("  z = ", z)
+    Escribir("Media aritmética: ", media)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

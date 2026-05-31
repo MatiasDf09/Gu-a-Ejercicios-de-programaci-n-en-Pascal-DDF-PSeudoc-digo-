@@ -1,0 +1,37 @@
+EJERCICIO 7 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Ingresar la edad de una persona y mostrar un mensaje según el rango:
+  - Entre 0 y 12 años      → "Es un niño"
+  - Entre 12 y 20 años     → "Es un adolescente"
+  - Mayor de 21 años       → "Es un adulto"
+
+  Nota: los rangos se interpretan sin solapamiento:
+        0 a 12 = niño | 13 a 20 = adolescente | 21 o más = adulto
+
+
+Datos de Entrada
+----------------
+  - edad (ENTERO): edad de la persona ingresada por el usuario
+
+
+Info de salida
+--------------
+  - La edad ingresada
+  - Mensaje: "Es un niño", "Es un adolescente" o "Es un adulto"
+
+
+Proceso
+-------
+  1. Solicitar e ingresar la edad
+  2. Evaluar el rango:
+     - Si edad <= 12        → mostrar "Es un niño"
+     - Si edad <= 20        → mostrar "Es un adolescente"
+     - En otro caso (>= 21) → mostrar "Es un adulto"
+  3. Mostrar la edad y el mensaje correspondiente
+
+
+VARS
+----
+  edad : ENTERO

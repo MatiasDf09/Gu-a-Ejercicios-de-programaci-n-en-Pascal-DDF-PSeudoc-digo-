@@ -1,0 +1,25 @@
+EJERCICIO 9 - Pseudocódigo
+==========================
+
+variables
+  salarioBruto, descuento, salarioNeto como REAL
+  PORCENTAJE_OBRA_SOCIAL como REAL
+
+INICIO
+    PORCENTAJE_OBRA_SOCIAL = 25
+
+    Escribir("=== Ejercicio 9: Descuento Obra Social ===")
+    Escribir("Ingrese el salario bruto: ")
+    Leer salarioBruto
+
+    descuento = salarioBruto * (PORCENTAJE_OBRA_SOCIAL / 100)
+    salarioNeto = salarioBruto - descuento
+
+    Escribir("Salario bruto:              ", salarioBruto)
+    Escribir("Porcentaje Obra Social:     ", PORCENTAJE_OBRA_SOCIAL, "%")
+    Escribir("Descuento Obra Social:      ", descuento)
+    Escribir("Salario neto:               ", salarioNeto)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN
