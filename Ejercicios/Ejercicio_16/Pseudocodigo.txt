@@ -1,0 +1,23 @@
+EJERCICIO 16 - Pseudocódigo
+===========================
+
+variables
+  radio, longitud, area, pi como REAL
+
+INICIO
+    Escribir("=== Ejercicio 16: Circunferencia y area del circulo ===")
+    Escribir("Ingrese el radio: ")
+    Leer radio
+
+    pi = 3.1415926535
+
+    longitud = (pi * pi) * radio
+    area = pi * (radio * radio)
+
+    Escribir("Radio ingresado: ", radio)
+    Escribir("Longitud de la circunferencia: ", longitud)
+    Escribir("Area del circulo: ", area)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

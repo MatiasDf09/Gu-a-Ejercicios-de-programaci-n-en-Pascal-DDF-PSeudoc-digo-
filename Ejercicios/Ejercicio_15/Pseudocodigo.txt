@@ -1,0 +1,26 @@
+EJERCICIO 15 - Pseudocódigo
+===========================
+
+variables
+  num1, num2, num3 como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 15: Orden numerico creciente ===")
+    Escribir("Ingrese el primer numero: ")
+    Leer num1
+    Escribir("Ingrese el segundo numero: ")
+    Leer num2
+    Escribir("Ingrese el tercer numero: ")
+    Leer num3
+
+    Escribir("Numeros ingresados: ", num1, ", ", num2, ", ", num3)
+
+    SI (num1 < num2) Y (num2 < num3) ENTONCES
+        Escribir("Los numeros estan en orden creciente")
+    SINO
+        Escribir("Los numeros NO estan en orden creciente")
+    FINSI
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

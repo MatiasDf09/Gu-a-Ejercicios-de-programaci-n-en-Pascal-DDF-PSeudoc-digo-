@@ -1,0 +1,35 @@
+EJERCICIO 17 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Convertir un valor ingresado en horas a minutos y segundos,
+  y mostrarlos por pantalla.
+
+  Conversiones:
+    minutos = horas × 60
+    segundos = horas × 3600
+
+
+Datos de Entrada
+----------------
+  - horas (REAL): cantidad de horas ingresada por el usuario
+
+
+Info de salida
+--------------
+  - El valor ingresado en horas
+  - El equivalente en minutos
+  - El equivalente en segundos
+
+
+Proceso
+-------
+  1. Solicitar e ingresar las horas
+  2. Calcular minutos = horas × 60
+  3. Calcular segundos = horas × 3600
+  4. Mostrar horas, minutos y segundos
+
+
+VARS
+----
+  horas, minutos, segundos : REAL

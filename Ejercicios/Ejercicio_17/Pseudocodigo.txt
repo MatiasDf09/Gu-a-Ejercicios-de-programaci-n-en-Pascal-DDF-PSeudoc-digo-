@@ -1,0 +1,21 @@
+EJERCICIO 17 - Pseudocódigo
+===========================
+
+variables
+  horas, minutos, segundos como REAL
+
+INICIO
+    Escribir("=== Ejercicio 17: Horas a minutos y segundos ===")
+    Escribir("Ingrese la cantidad de horas: ")
+    Leer horas
+
+    minutos = horas * 60
+    segundos = horas * 3600
+
+    Escribir("Horas ingresadas: ", horas)
+    Escribir("Equivalente en minutos: ", minutos)
+    Escribir("Equivalente en segundos: ", segundos)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

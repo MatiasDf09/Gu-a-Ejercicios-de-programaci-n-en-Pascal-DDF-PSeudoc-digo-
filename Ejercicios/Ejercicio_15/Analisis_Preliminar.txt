@@ -1,0 +1,37 @@
+EJERCICIO 15 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Escribir un algoritmo que lea 3 enteros y emita un mensaje que indique
+  si están o no en orden numérico creciente.
+
+  Orden creciente: cada número es menor que el siguiente.
+  Ejemplo en orden: 3, 7, 15  (3 < 7 < 15)
+  Ejemplo fuera de orden: 5, 2, 8
+
+
+Datos de Entrada
+----------------
+  - num1 (ENTERO): primer número
+  - num2 (ENTERO): segundo número
+  - num3 (ENTERO): tercer número
+
+
+Info de salida
+--------------
+  - Los tres valores ingresados
+  - Mensaje indicando si están o no en orden creciente
+
+
+Proceso
+-------
+  1. Solicitar e ingresar num1, num2 y num3
+  2. Verificar si num1 < num2 Y num2 < num3
+  3. Si se cumple → están en orden creciente
+     Si no se cumple → no están en orden creciente
+  4. Mostrar los valores y el mensaje correspondiente
+
+
+VARS
+----
+  num1, num2, num3 : ENTERO

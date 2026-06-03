@@ -1,0 +1,36 @@
+EJERCICIO 13 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Conociendo que la distancia entre la Luna y la Tierra es de
+  238857 millas, y que 1 milla = 1,609 km, escribir un programa
+  que visualice la distancia entre los 2 astros en Km.
+
+  Fórmula:
+    distanciaKm = distanciaMillas × kmPorMilla
+
+
+Datos de Entrada
+----------------
+  (Datos fijos del problema, no se ingresan por teclado)
+  - distanciaMillas = 238857
+  - kmPorMilla = 1.609
+
+
+Info de salida
+--------------
+  - La distancia en millas
+  - El factor de conversión (km por milla)
+  - La distancia en kilómetros
+
+
+Proceso
+-------
+  1. Asignar los valores conocidos (millas y factor de conversión)
+  2. Calcular distanciaKm = distanciaMillas × kmPorMilla
+  3. Mostrar la distancia en millas, el factor y el resultado en km
+
+
+VARS
+----
+  distanciaMillas, kmPorMilla, distanciaKm : REAL

@@ -1,0 +1,21 @@
+EJERCICIO 13 - Pseudocódigo
+===========================
+
+variables
+  distanciaMillas, kmPorMilla, distanciaKm como REAL
+
+INICIO
+    Escribir("=== Ejercicio 13: Distancia Luna - Tierra en km ===")
+
+    distanciaMillas = 238857
+    kmPorMilla = 1.609
+
+    distanciaKm = distanciaMillas * kmPorMilla
+
+    Escribir("Distancia en millas: ", distanciaMillas)
+    Escribir("1 milla = ", kmPorMilla, " km")
+    Escribir("Distancia en kilometros: ", distanciaKm)
+
+    Escribir("Fin, enter para salir...")
+    Leer
+FIN

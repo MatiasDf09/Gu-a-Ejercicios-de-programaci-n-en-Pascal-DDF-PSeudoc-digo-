@@ -1,0 +1,40 @@
+EJERCICIO 12 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Escribir un algoritmo que pida un año y determine si es bisiesto.
+
+  Un año es bisiesto cuando:
+  - Es múltiplo de 4 y no de 100, o
+  - Es múltiplo de 400.
+
+  Ejemplos:
+  - 2000 → bisiesto (múltiplo de 400)
+  - 2100 → no bisiesto (múltiplo de 4 y de 100, pero no de 400)
+  - 2024 → bisiesto (múltiplo de 4 y no de 100)
+
+
+Datos de Entrada
+----------------
+  - anio (ENTERO): año a evaluar
+
+
+Info de salida
+--------------
+  - El año ingresado
+  - Mensaje indicando si el año es BISIESTO o NO BISIESTO
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el año
+  2. Evaluar las condiciones de año bisiesto:
+     - Si (anio MOD 4 = 0) Y (anio MOD 100 <> 0) → es bisiesto
+     - O si (anio MOD 400 = 0) → es bisiesto
+     - En caso contrario → no es bisiesto
+  3. Mostrar el resultado
+
+
+VARS
+----
+  anio : ENTERO

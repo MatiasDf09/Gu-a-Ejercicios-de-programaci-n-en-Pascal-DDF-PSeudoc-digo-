@@ -1,0 +1,35 @@
+EJERCICIO 16 - Análisis Preliminar
+===================================
+
+Enunciado:
+  Escribir un programa para calcular la longitud de la circunferencia
+  y el área del círculo para un radio introducido por teclado.
+
+  Fórmulas (según la guía):
+    Longitud = π² × radio
+    Área     = π  × radio²
+
+
+Datos de Entrada
+----------------
+  - radio (REAL): radio del círculo ingresado por el usuario
+
+
+Info de salida
+--------------
+  - El radio ingresado
+  - La longitud de la circunferencia calculada
+  - El área del círculo calculada
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el radio
+  2. Calcular longitud = π² × radio
+  3. Calcular area = π × radio²
+  4. Mostrar el radio y los resultados
+
+
+VARS
+----
+  radio, longitud, area, pi : REAL
