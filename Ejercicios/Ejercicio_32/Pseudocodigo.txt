@@ -1,0 +1,46 @@
+EJERCICIO 32 - Pseudocódigo
+===========================
+
+función EsPrimo(n: ENTERO) : LÓGICO
+variables
+  d como ENTERO
+INICIO
+    SI n <= 1 ENTONCES
+        retornar FALSO
+    FINSI
+
+    d <- 2
+    MIENTRAS d <= (n DIV 2) HACER
+        SI (n MOD d) = 0 ENTONCES
+            retornar FALSO
+        FINSI
+        d <- d + 1
+    FINMIENTRAS
+
+    retornar VERDADERO
+FIN
+
+variables
+  num como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 32: Número Primo o Compuesto ===")
+    Escribir("")
+    Escribir("Ingrese un número entero: ")
+    Leer num
+
+    Escribir("")
+    SI num <= 1 ENTONCES
+        Escribir("El número ", num, " no es clasificado como primo ni compuesto.")
+    SINO
+        SI EsPrimo(num) ENTONCES
+            Escribir("El número ", num, " es Primo.")
+        SINO
+            Escribir("El número ", num, " es Compuesto.")
+        FINSI
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

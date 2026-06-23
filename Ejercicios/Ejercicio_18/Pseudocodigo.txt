@@ -1,0 +1,39 @@
+EJERCICIO 18 - Pseudocódigo
+===========================
+
+variables
+  nota como REAL
+
+INICIO
+    Escribir("=== Ejercicio 18: Calificación correspondiente a una nota ===")
+    Escribir("")
+    Escribir("Ingrese la nota obtenida (0 a 10): ")
+    Leer nota
+
+    SI (nota < 0) O (nota > 10) ENTONCES
+        Escribir("ERROR: La nota ingresada no es válida. Debe estar entre 0 y 10.")
+    SINO
+        Escribir("Resultados:")
+        SI (nota >= 0) Y (nota < 6) ENTONCES
+            Escribir("  Calificación: Suspenso")
+        SINO
+            SI (nota >= 6) Y (nota < 8) ENTONCES
+                Escribir("  Calificación: Aprobado")
+            SINO
+                SI (nota >= 8) Y (nota < 9) ENTONCES
+                    Escribir("  Calificación: Distinguido")
+                SINO
+                    SI (nota >= 9) Y (nota < 10) ENTONCES
+                        Escribir("  Calificación: Sobresaliente")
+                    SINO
+                        Escribir("  Calificación: Matrícula de Honor")
+                    FINSI
+                FINSI
+            FINSI
+        FINSI
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

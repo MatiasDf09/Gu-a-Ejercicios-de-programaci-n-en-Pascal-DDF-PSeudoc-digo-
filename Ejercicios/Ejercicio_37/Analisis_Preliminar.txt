@@ -1,0 +1,56 @@
+EJERCICIO 37 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un programa que lea el radio de un círculo y visualice:
+    - Área del círculo
+    - Diámetro del círculo
+    - Longitud de la circunferencia
+
+
+Datos de Entrada
+----------------
+  - radio (REAL): radio del círculo, debe ser mayor a 0.
+
+
+Datos de Salida
+---------------
+  - area      (REAL): área del círculo.
+  - diametro  (REAL): diámetro del círculo.
+  - longitud  (REAL): longitud de la circunferencia.
+
+
+Fórmulas
+--------
+  - Área      = π × radio²
+  - Diámetro  = 2 × radio
+  - Longitud  = 2 × π × radio
+
+
+Variables
+---------
+  - radio    (REAL): radio ingresado por el usuario.
+  - area     (REAL): resultado del cálculo del área.
+  - diametro (REAL): resultado del cálculo del diámetro.
+  - longitud (REAL): resultado del cálculo de la longitud.
+
+
+Módulos
+-------
+  - CalcularArea(r: REAL): REAL
+      Función que recibe el radio y retorna el área del círculo.
+      Fórmula: π × r²
+
+  - CalcularDiametro(r: REAL): REAL
+      Función que recibe el radio y retorna el diámetro del círculo.
+      Fórmula: 2 × r
+
+  - CalcularLongitud(r: REAL): REAL
+      Función que recibe el radio y retorna la longitud de la circunferencia.
+      Fórmula: 2 × π × r
+
+
+Aclaraciones
+------------
+  - Se valida que el radio ingresado sea estrictamente positivo (> 0).
+  - Se usa la constante Pi de la unidad math de Free Pascal.

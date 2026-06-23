@@ -1,0 +1,26 @@
+EJERCICIO 24 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Desarrollar un algoritmo que muestre los 50 primeros números enteros positivos.
+
+
+Datos de Entrada
+----------------
+  Ninguno.
+
+
+Info de salida
+--------------
+  - Los números enteros desde el 1 hasta el 50.
+
+
+Proceso
+-------
+  1. Utilizar un ciclo iterativo (bucle PARA) con una variable de control 'i' desde 1 hasta 50:
+     a. Mostrar el valor actual de 'i'.
+
+
+VARS
+----
+  i : ENTERO

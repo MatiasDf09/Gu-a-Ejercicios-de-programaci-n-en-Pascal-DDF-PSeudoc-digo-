@@ -1,0 +1,55 @@
+EJERCICIO 36 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Construir un programa que, a partir de la longitud de los dos catetos
+  de un triángulo rectángulo, obtenga:
+    - La hipotenusa
+    - Los dos ángulos agudos
+
+  Fórmula de la hipotenusa (Teorema de Pitágoras):
+    c = sqrt(a² + b²)
+
+  Fórmula de los ángulos agudos (usando arcotangente):
+    ángulo_A = arctan(a / b) × (180 / π)   -> ángulo opuesto al cateto A
+    ángulo_B = arctan(b / a) × (180 / π)   -> ángulo opuesto al cateto B
+
+
+Datos de Entrada
+----------------
+  - catA (REAL): longitud del cateto A (debe ser > 0).
+  - catB (REAL): longitud del cateto B (debe ser > 0).
+
+
+Datos de Salida
+---------------
+  - hip  (REAL): longitud de la hipotenusa.
+  - angA (REAL): ángulo agudo opuesto al cateto A, en grados.
+  - angB (REAL): ángulo agudo opuesto al cateto B, en grados.
+
+
+Variables
+---------
+  - catA (REAL): cateto A ingresado.
+  - catB (REAL): cateto B ingresado.
+  - hip  (REAL): hipotenusa calculada.
+  - angA (REAL): ángulo A en grados.
+  - angB (REAL): ángulo B en grados.
+
+
+Módulos
+-------
+  - CalcularHipotenusa(a, b: REAL): REAL
+      Función que aplica el Teorema de Pitágoras y retorna la hipotenusa.
+
+  - CalcularAngulos(a, b: REAL; var angA, angB: REAL)
+      Procedimiento que calcula los dos ángulos agudos del triángulo
+      en grados usando arctan y los asigna mediante parámetros var.
+
+
+Aclaraciones
+------------
+  - Se valida que ambos catetos sean estrictamente positivos (> 0).
+  - Los ángulos se convierten de radianes a grados multiplicando por 180/π.
+  - La suma de ambos ángulos agudos siempre debe ser 90°.
+  - Se usa la constante Pi de la unidad math de Free Pascal.

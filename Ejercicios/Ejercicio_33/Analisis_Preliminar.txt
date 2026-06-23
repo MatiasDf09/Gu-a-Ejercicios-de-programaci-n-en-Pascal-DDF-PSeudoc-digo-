@@ -1,0 +1,46 @@
+EJERCICIO 33 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo utilizando MODULARIDAD que pida 10 números enteros y 
+  visualice el menor y el mayor de ellos.
+
+
+Datos de Entrada
+----------------
+  - 10 números enteros ingresados por el usuario.
+
+
+Info de salida
+--------------
+  - El número menor de los 10 ingresados.
+  - El número mayor de los 10 ingresados.
+
+
+Proceso
+-------
+  1. Definir un procedimiento modular 'ObtenerLimites' que recibe por referencia dos variables, 'menor' y 'mayor' (ENTEROS):
+     a. Solicitar e ingresar el primer número.
+     b. Asignar dicho número a las variables 'menor' y 'mayor'.
+     c. Utilizar un ciclo iterativo (bucle PARA) con 'i' desde 2 hasta 10:
+        * Solicitar e ingresar el número 'num'.
+        * Si num > mayor entonces:
+            mayor = num
+        * Si num < menor entonces:
+            menor = num
+
+  2. En el módulo/programa principal:
+     a. Declarar las variables 'menor' y 'mayor'.
+     b. Mostrar el título del ejercicio.
+     c. Invocar al procedimiento 'ObtenerLimites(menor, mayor)'.
+     d. Mostrar en pantalla los valores de 'menor' y 'mayor' obtenidos.
+
+
+VARS
+----
+  Programa Principal:
+    menor, mayor : ENTERO
+
+  Procedimiento ObtenerLimites:
+    menor, mayor : ENTERO (Parámetros por referencia / salida)
+    i, num : ENTERO (Locales)

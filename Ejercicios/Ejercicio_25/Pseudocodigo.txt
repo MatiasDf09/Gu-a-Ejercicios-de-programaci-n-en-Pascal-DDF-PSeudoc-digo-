@@ -1,0 +1,29 @@
+EJERCICIO 25 - Pseudocódigo
+===========================
+
+variables
+  n, i como ENTERO
+  factorial como ENTERO GRANDE
+
+INICIO
+    Escribir("=== Ejercicio 25: Factorial de un Número ===")
+    Escribir("")
+    Escribir("Ingrese un número entero positivo: ")
+    Leer n
+
+    SI n < 0 ENTONCES
+        Escribir("ERROR: El número debe ser mayor o igual a 0.")
+    SINO
+        factorial <- 1
+        PARA i <- 1 HASTA n CON PASO 1 HACER
+            factorial <- factorial * i
+        FINPARA
+
+        Escribir("")
+        Escribir("El factorial de ", n, " (", n, "!) es: ", factorial)
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

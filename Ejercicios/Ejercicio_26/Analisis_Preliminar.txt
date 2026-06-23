@@ -1,0 +1,43 @@
+EJERCICIO 26 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que pida un entero y visualice su tabla de multiplicación. 
+  Debe implementarse utilizando tres estructuras iterativas distintas:
+  - MIENTRAS (while)
+  - REPETIR (repeat-until)
+  - PARA (for)
+
+
+Datos de Entrada
+----------------
+  - num (ENTERO): número entero ingresado por el usuario.
+
+
+Info de salida
+--------------
+  - La tabla de multiplicar del número (del 1 al 10) mostrada tres veces, detallando el ciclo utilizado en cada una.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el valor de 'num'.
+  2. Implementar la tabla de multiplicación con la estructura MIENTRAS:
+     a. Inicializar i = 1.
+     b. Mientras i <= 10 hacer:
+        * Mostrar "num x i = [num * i]"
+        * i = i + 1
+  3. Implementar la tabla de multiplicación con la estructura REPETIR:
+     a. Inicializar i = 1.
+     b. Repetir:
+        * Mostrar "num x i = [num * i]"
+        * i = i + 1
+        Hasta que i > 10
+  4. Implementar la tabla de multiplicación con la estructura PARA:
+     a. Para i = 1 hasta 10 con paso 1 hacer:
+        * Mostrar "num x i = [num * i]"
+
+
+VARS
+----
+  num, i : ENTERO

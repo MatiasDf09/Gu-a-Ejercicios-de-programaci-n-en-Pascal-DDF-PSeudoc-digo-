@@ -1,0 +1,54 @@
+EJERCICIO 36 - Pseudocódigo
+===========================
+
+función CalcularHipotenusa(a: REAL; b: REAL): REAL
+  INICIO
+    Retornar raiz(a * a + b * b)
+  FIN
+
+procedimiento CalcularAngulos(a: REAL; b: REAL; var angA: REAL; var angB: REAL)
+  INICIO
+    angA = arctan(a / b) * (180 / PI)
+    angB = arctan(b / a) * (180 / PI)
+  FIN
+
+variables
+  catA como REAL
+  catB como REAL
+  hip  como REAL
+  angA como REAL
+  angB como REAL
+
+INICIO
+  Escribir("=== Ejercicio 36: Triangulo Rectangulo ===")
+  Escribir("")
+
+  REPETIR
+    Escribir("Ingrese la longitud del cateto A: ")
+    Leer(catA)
+    SI catA <= 0 ENTONCES
+      Escribir("Error: el cateto debe ser mayor a 0.")
+    FIN SI
+  HASTA QUE catA > 0
+
+  REPETIR
+    Escribir("Ingrese la longitud del cateto B: ")
+    Leer(catB)
+    SI catB <= 0 ENTONCES
+      Escribir("Error: el cateto debe ser mayor a 0.")
+    FIN SI
+  HASTA QUE catB > 0
+
+  hip = CalcularHipotenusa(catA, catB)
+  CalcularAngulos(catA, catB, angA, angB)
+
+  Escribir("")
+  Escribir("Resultados:")
+  Escribir("  Hipotenusa              : ", hip)
+  Escribir("  Angulo opuesto cateto A : ", angA, " grados")
+  Escribir("  Angulo opuesto cateto B : ", angB, " grados")
+  Escribir("  Suma de angulos agudos  : ", angA + angB, " grados")
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

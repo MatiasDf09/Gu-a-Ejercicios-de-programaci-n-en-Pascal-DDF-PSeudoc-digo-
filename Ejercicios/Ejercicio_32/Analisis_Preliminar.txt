@@ -1,0 +1,51 @@
+EJERCICIO 32 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Desarrollar un algoritmo utilizando MODULARIDAD que determine si un número 
+  ingresado es primo o compuesto. Un número entero es primo si es mayor a 1 
+  y sólo es divisible por 1 y por sí mismo. En caso contrario (siendo mayor a 1), 
+  es compuesto.
+
+
+Datos de Entrada
+----------------
+  - num (ENTERO): número entero que se desea evaluar.
+
+
+Info de salida
+--------------
+  - Mensaje que indica si el número es "Primo", "Compuesto", o si no clasifica (menor o igual a 1).
+
+
+Proceso
+-------
+  1. Definir una función modular 'EsPrimo' que recibe un número 'n' (ENTERO) y retorna un valor lógico (VERDADERO/FALSO):
+     - Si n <= 1 entonces retornar FALSO.
+     - Inicializar divisor d = 2.
+     - Mientras d <= (n div 2) hacer:
+       * Si n MOD d == 0 entonces retornar FALSO (tiene un divisor propio, no es primo).
+       * d = d + 1
+     - Si el ciclo termina sin encontrar divisores, retornar VERDADERO.
+
+  2. En el módulo/programa principal:
+     a. Solicitar e ingresar 'num'.
+     b. Evaluar el valor de 'num':
+        * Si num <= 1 entonces:
+            Mostrar "El número no es primo ni compuesto."
+        * Si no:
+            * Invocar a la función EsPrimo(num).
+            * Si EsPrimo(num) es VERDADERO entonces:
+                Mostrar "El número es Primo."
+            * Si no:
+                Mostrar "El número es Compuesto."
+
+
+VARS
+----
+  Programa Principal:
+    num : ENTERO
+
+  Función EsPrimo:
+    n : ENTERO (Parámetro)
+    d : ENTERO (Divisor)

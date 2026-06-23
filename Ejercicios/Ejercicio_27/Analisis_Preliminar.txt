@@ -1,0 +1,33 @@
+EJERCICIO 27 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que muestre los "n" primeros números pares, donde n es un valor
+  ingresado por el usuario.
+
+
+Datos de Entrada
+----------------
+  - n (ENTERO): cantidad de números pares a mostrar (debe ser mayor a 0).
+
+
+Info de salida
+--------------
+  - Los primeros 'n' números pares positivos (2, 4, 6, ..., 2 * n).
+  - Mensaje de error si se ingresa un número menor o igual a 0.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número 'n'.
+  2. Validar que 'n' sea mayor a 0 (n > 0):
+     - Si n <= 0 entonces:
+         Mostrar "Error: El número debe ser mayor a 0."
+     - Si no (n es válido):
+         a. Utilizar un ciclo iterativo (bucle PARA) con 'i' desde 1 hasta 'n':
+            * Mostrar el resultado de i * 2.
+
+
+VARS
+----
+  n, i : ENTERO

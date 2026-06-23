@@ -1,0 +1,38 @@
+EJERCICIO 26 - Pseudocódigo
+===========================
+
+variables
+  num, i como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 26: Tabla de Multiplicar ===")
+    Escribir("")
+    Escribir("Ingrese un número entero: ")
+    Leer num
+
+    Escribir("")
+    Escribir("--- Usando ciclo MIENTRAS ---")
+    i <- 1
+    MIENTRAS i <= 10 HACER
+        Escribir(num, " x ", i, " = ", num * i)
+        i <- i + 1
+    FINMIENTRAS
+
+    Escribir("")
+    Escribir("--- Usando ciclo REPETIR-HASTA QUE ---")
+    i <- 1
+    REPETIR
+        Escribir(num, " x ", i, " = ", num * i)
+        i <- i + 1
+    HASTA QUE i > 10
+
+    Escribir("")
+    Escribir("--- Usando ciclo PARA ---")
+    PARA i <- 1 HASTA 10 CON PASO 1 HACER
+        Escribir(num, " x ", i, " = ", num * i)
+    FINPARA
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

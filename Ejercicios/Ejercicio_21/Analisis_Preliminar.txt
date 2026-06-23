@@ -1,0 +1,38 @@
+EJERCICIO 21 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que lee 3 números y nos indica todas sus relaciones de igualdad.
+
+
+Datos de Entrada
+----------------
+  - num1 (REAL): primer número ingresado por el usuario.
+  - num2 (REAL): segundo número ingresado por el usuario.
+  - num3 (REAL): tercer número ingresado por el usuario.
+
+
+Info de salida
+--------------
+  - Mensaje descriptivo con las relaciones de igualdad halladas entre los tres números.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar los números num1, num2 y num3.
+  2. Evaluar las relaciones de igualdad mediante condicionales:
+     - Si (num1 = num2) y (num2 = num3) entonces:
+         Mostrar "Los tres números ingresados son iguales."
+     - Si no, si (num1 = num2) entonces:
+         Mostrar "El primer número y el segundo son iguales."
+     - Si no, si (num1 = num3) entonces:
+         Mostrar "El primer número y el tercero son iguales."
+     - Si no, si (num2 = num3) entonces:
+         Mostrar "El segundo número y el tercero son iguales."
+     - Si no:
+         Mostrar "Los tres números son distintos."
+
+
+VARS
+----
+  num1, num2, num3 : REAL

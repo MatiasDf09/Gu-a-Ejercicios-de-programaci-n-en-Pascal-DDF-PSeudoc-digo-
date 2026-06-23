@@ -1,0 +1,36 @@
+EJERCICIO 28 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que muestre la suma de los "n" primeros números impares,
+  donde "n" es un valor ingresado por teclado (por ejemplo, n = 30).
+
+
+Datos de Entrada
+----------------
+  - n (ENTERO): cantidad de números impares a sumar (ingresado por teclado).
+
+
+Info de salida
+--------------
+  - La suma total de los primeros 'n' números impares.
+  - Mensaje de error si la cantidad ingresada 'n' es menor o igual a 0.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número 'n'.
+  2. Validar que 'n' sea mayor a 0 (n > 0):
+     - Si n <= 0 entonces:
+         Mostrar "Error: La cantidad debe ser mayor a 0."
+     - Si no (n es válido):
+         a. Inicializar suma = 0.
+         b. Utilizar un ciclo iterativo (bucle PARA) con 'i' desde 1 hasta 'n':
+            * Calcular el número impar actual: impar = 2 * i - 1
+            * Acumular la suma: suma = suma + impar
+         c. Mostrar el resultado de la suma.
+
+
+VARS
+----
+  n, i, suma, impar : ENTERO

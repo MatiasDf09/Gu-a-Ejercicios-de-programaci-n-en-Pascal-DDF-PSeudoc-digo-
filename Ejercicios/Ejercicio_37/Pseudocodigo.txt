@@ -1,0 +1,49 @@
+EJERCICIO 37 - Pseudocódigo
+===========================
+
+función CalcularArea(r: REAL): REAL
+  INICIO
+    Retornar PI * r * r
+  FIN
+
+función CalcularDiametro(r: REAL): REAL
+  INICIO
+    Retornar 2 * r
+  FIN
+
+función CalcularLongitud(r: REAL): REAL
+  INICIO
+    Retornar 2 * PI * r
+  FIN
+
+variables
+  radio    como REAL
+  area     como REAL
+  diametro como REAL
+  longitud como REAL
+
+INICIO
+  Escribir("=== Ejercicio 37: Propiedades del Circulo ===")
+  Escribir("")
+
+  REPETIR
+    Escribir("Ingrese el radio del circulo: ")
+    Leer(radio)
+    SI radio <= 0 ENTONCES
+      Escribir("Error: el radio debe ser mayor a 0.")
+    FIN SI
+  HASTA QUE radio > 0
+
+  area     = CalcularArea(radio)
+  diametro = CalcularDiametro(radio)
+  longitud = CalcularLongitud(radio)
+
+  Escribir("")
+  Escribir("Resultados para radio = ", radio, ":")
+  Escribir("  Area del circulo           : ", area)
+  Escribir("  Diametro del circulo       : ", diametro)
+  Escribir("  Longitud de la circunferen.: ", longitud)
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

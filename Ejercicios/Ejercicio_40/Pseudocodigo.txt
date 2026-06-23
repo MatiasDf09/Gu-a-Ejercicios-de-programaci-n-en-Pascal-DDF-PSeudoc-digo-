@@ -1,0 +1,28 @@
+EJERCICIO 40 - Pseudocódigo
+===========================
+
+función CelsiusAFahrenheit(c: REAL): REAL
+  INICIO
+    Retornar (9 / 5 * c) + 32
+  FIN
+
+variables
+  celsius    como REAL
+  fahrenheit como REAL
+
+INICIO
+  Escribir("=== Ejercicio 40: Celsius a Fahrenheit ===")
+  Escribir("")
+
+  Escribir("Ingrese la temperatura en grados Celsius: ")
+  Leer(celsius)
+
+  fahrenheit = CelsiusAFahrenheit(celsius)
+
+  Escribir("")
+  Escribir("Resultado:")
+  Escribir("  ", celsius, " °C  =  ", fahrenheit, " °F")
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

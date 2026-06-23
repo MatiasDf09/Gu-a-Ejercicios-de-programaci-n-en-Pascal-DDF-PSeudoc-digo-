@@ -1,0 +1,29 @@
+EJERCICIO 28 - Pseudocódigo
+===========================
+
+variables
+  n, i, suma, impar como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 28: Suma de los n primeros números impares ===")
+    Escribir("")
+    Escribir("Ingrese la cantidad de números impares a sumar: ")
+    Leer n
+
+    SI n <= 0 ENTONCES
+        Escribir("ERROR: La cantidad debe ser mayor a 0.")
+    SINO
+        suma <- 0
+        PARA i <- 1 HASTA n CON PASO 1 HACER
+            impar <- 2 * i - 1
+            suma <- suma + impar
+        FINPARA
+
+        Escribir("")
+        Escribir("La suma de los primeros ", n, " números impares es: ", suma)
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

@@ -1,0 +1,39 @@
+EJERCICIO 38 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un programa que calcule la potencia de un número. La función
+  recibirá como parámetros la base y el exponente.
+
+
+Datos de Entrada
+----------------
+  - base      (REAL):    valor base de la potencia.
+  - exponente (ENTERO): valor entero del exponente (debe ser >= 0).
+
+
+Datos de Salida
+---------------
+  - resultado (REAL): valor de base elevado a exponente.
+
+
+Variables
+---------
+  - base      (REAL):    base ingresada por el usuario.
+  - exponente (ENTERO): exponente ingresado por el usuario.
+  - resultado (REAL):   resultado de la potencia calculada.
+
+
+Módulos
+-------
+  - CalcularPotencia(b: REAL; exp: ENTERO): REAL
+      Función que recibe la base y el exponente, y retorna b^exp.
+      Si exp = 0, retorna 1.
+      Si exp > 0, acumula el producto de b consigo mismo exp veces.
+
+
+Aclaraciones
+------------
+  - Se valida que el exponente sea no negativo (>= 0).
+  - Si base = 0 y exponente = 0, se define el resultado como 1.
+  - El exponente negativo no se contempla en este ejercicio.

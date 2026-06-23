@@ -1,0 +1,30 @@
+EJERCICIO 31 - Pseudocódigo
+===========================
+
+función EsBisiesto(anio: ENTERO) : LÓGICO
+INICIO
+    SI ((anio MOD 4 = 0) Y (anio MOD 100 <> 0)) O (anio MOD 400 = 0) ENTONCES
+        retornar VERDADERO
+    SINO
+        retornar FALSO
+    FINSI
+FIN
+
+variables
+  anio como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 31: Años Bisiestos del Siglo XX (1901-2000) ===")
+    Escribir("")
+    Escribir("Lista de años bisiestos:")
+
+    PARA anio <- 1901 HASTA 2000 CON PASO 1 HACER
+        SI EsBisiesto(anio) ENTONCES
+            Escribir("  -> ", anio)
+        FINSI
+    FINPARA
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

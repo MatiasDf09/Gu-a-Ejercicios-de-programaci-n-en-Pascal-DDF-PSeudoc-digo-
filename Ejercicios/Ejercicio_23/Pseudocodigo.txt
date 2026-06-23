@@ -1,0 +1,32 @@
+EJERCICIO 23 - Pseudocódigo
+===========================
+
+variables
+  i como ENTERO
+  nota1, nota2, nota3, promedio como REAL
+
+INICIO
+    Escribir("=== Ejercicio 23: Promedio de 7 Alumnos ===")
+    Escribir("")
+
+    PARA i <- 1 HASTA 7 CON PASO 1 HACER
+        Escribir("----------------------------------------")
+        Escribir("Alumno Nro: ", i)
+        Escribir("Ingrese la primera nota: ")
+        Leer nota1
+        Escribir("Ingrese la segunda nota: ")
+        Leer nota2
+        Escribir("Ingrese la tercera nota: ")
+        Leer nota3
+
+        promedio <- (nota1 + nota2 + nota3) / 3
+
+        Escribir("Resumen:")
+        Escribir("  Notas ingresadas: ", nota1, ", ", nota2, ", ", nota3)
+        Escribir("  Promedio final:   ", promedio)
+        Escribir("")
+    FINPARA
+
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

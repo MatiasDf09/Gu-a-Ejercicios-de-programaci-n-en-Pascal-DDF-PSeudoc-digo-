@@ -1,0 +1,36 @@
+EJERCICIO 25 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que pida un entero positivo y calcule su factorial.
+  n! = 1 * 2 * 3 * 4 * ... * (n-1) * n.
+
+
+Datos de Entrada
+----------------
+  - n (ENTERO): número entero del cual se desea calcular el factorial (debe ser >= 0).
+
+
+Info de salida
+--------------
+  - El resultado del factorial de n (ENTERO).
+  - Mensaje de error en caso de ingresar un número negativo.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número 'n'.
+  2. Validar que 'n' sea no negativo (n >= 0):
+     - Si n < 0 entonces:
+         Mostrar "Error: El número debe ser mayor o igual a 0."
+     - Si no (n es válido):
+         a. Inicializar factorial = 1.
+         b. Utilizar un ciclo iterativo (bucle PARA) con 'i' desde 1 hasta 'n':
+            * factorial = factorial * i
+         c. Mostrar el resultado: "El factorial de n es [factorial]".
+
+
+VARS
+----
+  n, i : ENTERO
+  factorial : ENTERO GRANDE (Int64)

@@ -1,0 +1,38 @@
+EJERCICIO 20 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que calcule la edad de una persona recibiendo como entrada
+  la fecha de nacimiento y la fecha actual, ambas en 3 variables.
+
+
+Datos de Entrada
+----------------
+  - diaNac, mesNac, anioNac (ENTEROS): día, mes y año de nacimiento.
+  - diaAct, mesAct, anioAct (ENTEROS): día, mes y año actual.
+
+
+Info de salida
+--------------
+  - La edad de la persona en años (ENTERO).
+
+
+Proceso
+-------
+  1. Solicitar e ingresar la fecha de nacimiento (diaNac, mesNac, anioNac).
+  2. Solicitar e ingresar la fecha actual (diaAct, mesAct, anioAct).
+  3. Realizar el cálculo inicial de la edad restando los años:
+     edad = anioAct - anioNac
+  4. Verificar si la persona ya cumplió años en el año actual:
+     - Si (mesAct < mesNac) entonces:
+         edad = edad - 1
+     - Si no, si (mesAct = mesNac) y (diaAct < diaNac) entonces:
+         edad = edad - 1
+  5. Mostrar la edad calculada.
+
+
+VARS
+----
+  diaNac, mesNac, anioNac : ENTERO
+  diaAct, mesAct, anioAct : ENTERO
+  edad : ENTERO

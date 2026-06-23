@@ -1,0 +1,45 @@
+EJERCICIO 20 - Pseudocódigo
+===========================
+
+variables
+  diaNac, mesNac, anioNac como ENTERO
+  diaAct, mesAct, anioAct como ENTERO
+  edad como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 20: Calcular edad de una persona ===")
+    Escribir("")
+    Escribir("--- Fecha de Nacimiento ---")
+    Escribir("Ingrese el día de nacimiento: ")
+    Leer diaNac
+    Escribir("Ingrese el mes de nacimiento: ")
+    Leer mesNac
+    Escribir("Ingrese el año de nacimiento: ")
+    Leer anioNac
+
+    Escribir("")
+    Escribir("--- Fecha Actual ---")
+    Escribir("Ingrese el día actual: ")
+    Leer diaAct
+    Escribir("Ingrese el mes actual: ")
+    Leer mesAct
+    Escribir("Ingrese el año actual: ")
+    Leer anioAct
+
+    edad <- anioAct - anioNac
+
+    SI (mesAct < mesNac) ENTONCES
+        edad <- edad - 1
+    SINO
+        SI (mesAct = mesNac) Y (diaAct < diaNac) ENTONCES
+            edad <- edad - 1
+        FINSI
+    FINSI
+
+    Escribir("")
+    Escribir("La edad calculada es: ", edad, " años.")
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

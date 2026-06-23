@@ -1,0 +1,36 @@
+EJERCICIO 23 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que calcule el promedio de 7 alumnos, recibiendo como entrada 
+  3 notas por alumno y mostrando las notas ingresadas y el promedio de cada uno.
+
+
+Datos de Entrada
+----------------
+  Para cada uno de los 7 alumnos:
+  - nota1 (REAL): primera nota del alumno.
+  - nota2 (REAL): segunda nota del alumno.
+  - nota3 (REAL): tercera nota del alumno.
+
+
+Info de salida
+--------------
+  Para cada uno de los 7 alumnos:
+  - Las notas ingresadas.
+  - El promedio obtenido (REAL).
+
+
+Proceso
+-------
+  1. Utilizar un ciclo iterativo (bucle PARA) con una variable de control 'i' desde 1 hasta 7:
+     a. Solicitar e ingresar nota1, nota2 y nota3 para el alumno 'i'.
+     b. Calcular el promedio del alumno 'i':
+        promedio = (nota1 + nota2 + nota3) / 3
+     c. Mostrar un resumen con las notas (nota1, nota2, nota3) y el promedio.
+
+
+VARS
+----
+  i : ENTERO
+  nota1, nota2, nota3, promedio : REAL

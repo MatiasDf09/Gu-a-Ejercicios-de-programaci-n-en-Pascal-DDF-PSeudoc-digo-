@@ -1,0 +1,47 @@
+EJERCICIO 34 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que pida un entero positivo y, según la cantidad
+  de dígitos que tenga, calcule y muestre:
+    - 1 dígito:       Cubo del número
+    - 2 dígitos:      Cuadrado del número
+    - Más de 2 dígitos: Raíz cuadrada del número
+  Usar MODULARIDAD.
+
+
+Datos de Entrada
+----------------
+  - numero (ENTERO): número entero positivo ingresado por el usuario.
+
+
+Datos de Salida
+---------------
+  - Resultado (REAL o ENTERO): cubo, cuadrado o raíz cuadrada según corresponda.
+
+
+Variables
+---------
+  - numero    (ENTERO): número ingresado por el usuario.
+  - resultado (REAL):   resultado de la operación aplicada.
+  - digitos   (ENTERO): cantidad de dígitos del número.
+
+
+Módulos
+-------
+  - ContarDigitos(n: ENTERO): ENTERO
+      Función que recibe un entero positivo y retorna la cantidad de dígitos
+      contando cuántas veces se puede dividir por 10 hasta llegar a 0.
+
+  - Calcular(n: ENTERO; digitos: ENTERO): REAL
+      Función que, según la cantidad de dígitos, retorna:
+        - digitos = 1  → n^3 (cubo)
+        - digitos = 2  → n^2 (cuadrado)
+        - digitos >= 3 → sqrt(n) (raíz cuadrada)
+
+
+Aclaraciones
+------------
+  - Se valida que el número ingresado sea positivo (>= 1).
+  - Se usa la función sqrt() de Pascal para la raíz cuadrada.
+  - La cantidad de dígitos se cuenta dividiendo el número por 10 iterativamente.

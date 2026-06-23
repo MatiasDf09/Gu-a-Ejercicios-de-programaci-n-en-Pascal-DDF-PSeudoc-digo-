@@ -1,0 +1,18 @@
+EJERCICIO 24 - Pseudocódigo
+===========================
+
+variables
+  i como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 24: Primeros 50 enteros positivos ===")
+    Escribir("")
+
+    PARA i <- 1 HASTA 50 CON PASO 1 HACER
+        Escribir(i)
+    FINPARA
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

@@ -1,0 +1,42 @@
+EJERCICIO 39 - Análisis Preliminar
+==================================
+
+Enunciado:
+  La secuencia de Fibonacci: 0, 1, 1, 2, 3, 5, 8, 13…, se obtiene partiendo
+  de los números 0 y 1, y a partir de ellos cada número se obtiene sumando
+  los 2 anteriores:
+
+    an = an-1 + an-2
+
+  Escribir un programa que visualice n cantidad de números de Fibonacci.
+
+
+Datos de Entrada
+----------------
+  - n (ENTERO): cantidad de términos de la secuencia a mostrar (debe ser > 0).
+
+
+Datos de Salida
+---------------
+  - Los primeros n números de la secuencia de Fibonacci.
+
+
+Variables
+---------
+  - n (ENTERO): cantidad de términos solicitada por el usuario.
+
+
+Módulos
+-------
+  - MostrarSecuenciaFibonacci(cant: ENTERO)
+      Procedimiento que recibe la cantidad de términos y los muestra en pantalla.
+      Comienza con 0 y 1; cada término siguiente es la suma de los dos anteriores.
+
+      Variables internas: i (ENTERO), anterior, actual, siguiente (ENTERO GRANDE).
+
+
+Aclaraciones
+------------
+  - Se valida que n sea mayor a 0.
+  - Los dos primeros términos fijos son 0 y 1.
+  - Se usa tipo entero grande (Int64) para soportar secuencias más largas.

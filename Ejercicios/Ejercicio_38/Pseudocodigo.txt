@@ -1,0 +1,48 @@
+EJERCICIO 38 - Pseudocódigo
+===========================
+
+función CalcularPotencia(b: REAL; exp: ENTERO): REAL
+  variables
+    i, resultado como REAL
+  INICIO
+    SI exp = 0 ENTONCES
+      Retornar 1
+    FIN SI
+
+    resultado = 1
+    PARA i <- 1 HASTA exp CON PASO 1 HACER
+      resultado = resultado * b
+    FIN PARA
+
+    Retornar resultado
+  FIN
+
+variables
+  base      como REAL
+  exponente como ENTERO
+  resultado como REAL
+
+INICIO
+  Escribir("=== Ejercicio 38: Potencia de un Numero ===")
+  Escribir("")
+
+  Escribir("Ingrese la base: ")
+  Leer(base)
+
+  REPETIR
+    Escribir("Ingrese el exponente (entero >= 0): ")
+    Leer(exponente)
+    SI exponente < 0 ENTONCES
+      Escribir("Error: el exponente debe ser mayor o igual a 0.")
+    FIN SI
+  HASTA QUE exponente >= 0
+
+  resultado = CalcularPotencia(base, exponente)
+
+  Escribir("")
+  Escribir("Resultado:")
+  Escribir("  ", base, " elevado a ", exponente, " = ", resultado)
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

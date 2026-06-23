@@ -1,0 +1,33 @@
+EJERCICIO 19 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que pida 3 enteros y muestre el menor.
+
+
+Datos de Entrada
+----------------
+  - num1 (ENTERO): primer número entero ingresado por el usuario
+  - num2 (ENTERO): segundo número entero ingresado por el usuario
+  - num3 (ENTERO): tercer número entero ingresado por el usuario
+
+
+Info de salida
+--------------
+  - El menor de los tres números enteros ingresados.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar los valores de num1, num2 y num3.
+  2. Asumir inicialmente que el menor es num1 (menor = num1).
+  3. Comparar menor con num2:
+     - Si num2 < menor entonces menor = num2
+  4. Comparar menor con num3:
+     - Si num3 < menor entonces menor = num3
+  5. Mostrar el valor final de 'menor'.
+
+
+VARS
+----
+  num1, num2, num3, menor : ENTERO

@@ -1,0 +1,44 @@
+EJERCICIO 33 - Pseudocódigo
+===========================
+
+procedimiento ObtenerLimites(ref menor: ENTERO, ref mayor: ENTERO)
+variables
+  i, num como ENTERO
+INICIO
+    Escribir("Ingrese el número 1: ")
+    Leer num
+    menor <- num
+    mayor <- num
+
+    PARA i <- 2 HASTA 10 CON PASO 1 HACER
+        Escribir("Ingrese el número ", i, ": ")
+        Leer num
+
+        SI num > mayor ENTONCES
+            mayor <- num
+        FINSI
+
+        SI num < menor ENTONCES
+            menor <- num
+        FINSI
+    FINPARA
+FIN
+
+variables
+  menor, mayor como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 33: Mayor y Menor de 10 números ===")
+    Escribir("")
+
+    ObtenerLimites(menor, mayor)
+
+    Escribir("")
+    Escribir("Resultados:")
+    Escribir("  El menor número ingresado es: ", menor)
+    Escribir("  El mayor número ingresado es: ", mayor)
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

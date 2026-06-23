@@ -1,0 +1,39 @@
+EJERCICIO 29 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Un número perfecto es aquel que es igual a la suma de todos sus divisores propios 
+  (excepto él mismo). Escribir un programa que muestre todos los números perfectos 
+  hasta un número límite dado leído del teclado.
+
+
+Datos de Entrada
+----------------
+  - limite (ENTERO): valor máximo hasta el cual se evaluarán y buscarán números perfectos.
+
+
+Info de salida
+--------------
+  - La lista de números perfectos hallados en el rango desde 2 hasta 'limite'.
+  - Mensaje de error si el límite ingresado es menor a 2.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el número 'limite'.
+  2. Validar que 'limite' sea mayor o igual a 2:
+     - Si limite < 2 entonces:
+         Mostrar "Error: El límite debe ser mayor o igual a 2."
+     - Si no (limite es válido):
+         a. Para cada número 'num' desde 2 hasta 'limite':
+            * Inicializar acumulador: sumaDiv = 0
+            * Para cada posible divisor 'd' desde 1 hasta (num div 2):
+              * Si num MOD d == 0 entonces:
+                  Acumular divisor: sumaDiv = sumaDiv + d
+            * Si sumaDiv == num entonces:
+                Mostrar 'num' (es un número perfecto).
+
+
+VARS
+----
+  limite, num, d, sumaDiv : ENTERO

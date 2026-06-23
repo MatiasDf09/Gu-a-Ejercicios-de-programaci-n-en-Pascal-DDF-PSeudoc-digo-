@@ -1,0 +1,47 @@
+EJERCICIO 39 - Pseudocódigo
+===========================
+
+procedimiento MostrarSecuenciaFibonacci(cant: ENTERO)
+  variables
+    i, anterior, actual, siguiente como ENTERO GRANDE
+  INICIO
+    SI cant >= 1 ENTONCES
+      Escribir("  ", 0)
+    FIN SI
+
+    SI cant >= 2 ENTONCES
+      Escribir("  ", 1)
+      anterior = 0
+      actual   = 1
+
+      PARA i <- 3 HASTA cant CON PASO 1 HACER
+        siguiente = anterior + actual
+        Escribir("  ", siguiente)
+        anterior  = actual
+        actual    = siguiente
+      FIN PARA
+    FIN SI
+  FIN
+
+variables
+  n como ENTERO
+
+INICIO
+  Escribir("=== Ejercicio 39: Secuencia de Fibonacci ===")
+  Escribir("")
+
+  REPETIR
+    Escribir("Ingrese la cantidad de numeros de Fibonacci a mostrar: ")
+    Leer(n)
+    SI n <= 0 ENTONCES
+      Escribir("Error: la cantidad debe ser mayor a 0.")
+    FIN SI
+  HASTA QUE n > 0
+
+  Escribir("")
+  Escribir("Primeros ", n, " numeros de Fibonacci:")
+  MostrarSecuenciaFibonacci(n)
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

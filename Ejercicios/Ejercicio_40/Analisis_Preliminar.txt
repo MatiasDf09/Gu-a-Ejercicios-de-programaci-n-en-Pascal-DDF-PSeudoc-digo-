@@ -1,0 +1,39 @@
+EJERCICIO 40 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un programa que convierta una temperatura de Celsius a Fahrenheit.
+
+
+Datos de Entrada
+----------------
+  - celsius (REAL): temperatura en grados Celsius ingresada por el usuario.
+
+
+Datos de Salida
+---------------
+  - fahrenheit (REAL): temperatura equivalente en grados Fahrenheit.
+
+
+Fórmula
+-------
+  F° = (9/5 × C°) + 32
+
+
+Variables
+---------
+  - celsius    (REAL): temperatura en Celsius ingresada.
+  - fahrenheit (REAL): temperatura convertida a Fahrenheit.
+
+
+Módulos
+-------
+  - CelsiusAFahrenheit(c: REAL): REAL
+      Función que recibe una temperatura en Celsius y retorna su
+      equivalente en Fahrenheit aplicando la fórmula de conversión.
+
+
+Aclaraciones
+------------
+  - Acepta cualquier valor real de Celsius (incluye negativos, ej. -40).
+  - No requiere validación de rango: toda temperatura en Celsius es válida.

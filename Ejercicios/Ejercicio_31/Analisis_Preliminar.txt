@@ -1,0 +1,40 @@
+EJERCICIO 31 - Análisis Preliminar
+==================================
+
+Enunciado:
+  A partir de este punto, resolver utilizando MODULARIDAD.
+  Desarrollar un algoritmo que visualice todos los años bisiestos del siglo XX 
+  (rango de años: 1901 a 2000).
+
+
+Datos de Entrada
+----------------
+  Ninguno (los límites están determinados por definición: 1901 a 2000).
+
+
+Info de salida
+--------------
+  - Lista de los años bisiestos del siglo XX.
+
+
+Proceso
+-------
+  1. Definir una función modular 'EsBisiesto' que recibe como parámetro un año (ENTERO) y retorna un valor lógico (VERDADERO/FALSO):
+     - Retorna VERDADERO si:
+       (anio MOD 4 == 0 Y anio MOD 100 <> 0) O (anio MOD 400 == 0)
+     - Retorna FALSO en caso contrario.
+
+  2. En el módulo/programa principal:
+     a. Mostrar un encabezado.
+     b. Realizar un ciclo iterativo (bucle PARA) con 'anio' desde 1901 hasta 2000:
+        * Si EsBisiesto(anio) es VERDADERO entonces:
+            Mostrar 'anio'
+
+
+VARS
+----
+  Programa Principal:
+    anio : ENTERO
+
+  Función EsBisiesto:
+    anio : ENTERO (Parámetro)

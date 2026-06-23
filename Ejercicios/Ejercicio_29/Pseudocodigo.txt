@@ -1,0 +1,35 @@
+EJERCICIO 29 - Pseudocódigo
+===========================
+
+variables
+  limite, num, d, sumaDiv como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 29: Números Perfectos ===")
+    Escribir("")
+    Escribir("Ingrese el número límite para buscar números perfectos: ")
+    Leer limite
+
+    SI limite < 2 ENTONCES
+        Escribir("ERROR: El límite debe ser mayor o igual a 2.")
+    SINO
+        Escribir("")
+        Escribir("Números perfectos encontrados hasta ", limite, ":")
+        PARA num <- 2 HASTA limite CON PASO 1 HACER
+            sumaDiv <- 0
+            PARA d <- 1 HASTA (num DIV 2) CON PASO 1 HACER
+                SI (num MOD d) = 0 ENTONCES
+                    sumaDiv <- sumaDiv + d
+                FINSI
+            FINPARA
+
+            SI sumaDiv = num ENTONCES
+                Escribir("  -> ", num, " es un número perfecto")
+            FINSI
+        FINPARA
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

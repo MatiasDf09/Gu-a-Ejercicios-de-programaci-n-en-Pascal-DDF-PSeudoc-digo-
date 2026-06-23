@@ -1,0 +1,46 @@
+EJERCICIO 22 - Pseudocódigo
+===========================
+
+variables
+  op1, op2 como ENTERO
+  operador como CARACTER
+
+INICIO
+    Escribir("=== Ejercicio 22: Calculadora Simple ===")
+    Escribir("")
+    Escribir("Ingrese el primer operando (entero): ")
+    Leer op1
+    Escribir("Ingrese el operador (+, -, *, /, %): ")
+    Leer operador
+    Escribir("Ingrese el segundo operando (entero): ")
+    Leer op2
+
+    Escribir("")
+    Escribir("Resultado:")
+    SEGÚN operador HACER
+        '+':
+            Escribir("  ", op1, " + ", op2, " = ", op1 + op2)
+        '-':
+            Escribir("  ", op1, " - ", op2, " = ", op1 - op2)
+        '*':
+            Escribir("  ", op1, " * ", op2, " = ", op1 * op2)
+        '/':
+            SI op2 = 0 ENTONCES
+                Escribir("  ERROR: No se puede dividir por cero")
+            SINO
+                Escribir("  ", op1, " / ", op2, " = ", op1 / op2)
+            FINSI
+        '%':
+            SI op2 = 0 ENTONCES
+                Escribir("  ERROR: No se puede calcular el resto (módulo) con divisor cero")
+            SINO
+                Escribir("  ", op1, " % ", op2, " = ", op1 MOD op2)
+            FINSI
+        OTRO:
+            Escribir("  ERROR: Operador '", operador, "' no es válido.")
+    FINSEGÚN
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

@@ -1,0 +1,66 @@
+EJERCICIO 34 - Pseudocódigo
+===========================
+
+función ContarDigitos(n: ENTERO): ENTERO
+  variables
+    cantidad como ENTERO
+  INICIO
+    cantidad = 0
+    MIENTRAS n > 0 HACER
+      n = n div 10
+      cantidad = cantidad + 1
+    FIN MIENTRAS
+    Retornar cantidad
+  FIN
+
+función Calcular(n: ENTERO; digitos: ENTERO): REAL
+  INICIO
+    SEGÚN digitos HACER
+      CASO 1:
+        Retornar n * n * n
+      CASO 2:
+        Retornar n * n
+      SINO:
+        Retornar raiz(n)
+    FIN SEGÚN
+  FIN
+
+variables
+  numero  como ENTERO
+  digitos como ENTERO
+  resultado como REAL
+
+INICIO
+  Escribir("=== Ejercicio 34: Operacion segun cantidad de digitos ===")
+  Escribir("")
+
+  REPETIR
+    Escribir("Ingrese un numero entero positivo: ")
+    Leer(numero)
+    SI numero < 1 ENTONCES
+      Escribir("Error: el numero debe ser positivo (>= 1).")
+    FIN SI
+  HASTA QUE numero >= 1
+
+  digitos   = ContarDigitos(numero)
+  resultado = Calcular(numero, digitos)
+
+  Escribir("")
+  Escribir("Numero ingresado: ", numero)
+  Escribir("Cantidad de digitos: ", digitos)
+
+  SEGÚN digitos HACER
+    CASO 1:
+      Escribir("Operacion: Cubo")
+      Escribir("Resultado: ", resultado)
+    CASO 2:
+      Escribir("Operacion: Cuadrado")
+      Escribir("Resultado: ", resultado)
+    SINO:
+      Escribir("Operacion: Raiz cuadrada")
+      Escribir("Resultado: ", resultado)
+  FIN SEGÚN
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

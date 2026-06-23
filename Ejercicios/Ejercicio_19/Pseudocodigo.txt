@@ -1,0 +1,33 @@
+EJERCICIO 19 - Pseudocódigo
+===========================
+
+variables
+  num1, num2, num3, menor como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 19: Menor de tres números enteros ===")
+    Escribir("")
+    Escribir("Ingrese el primer número: ")
+    Leer num1
+    Escribir("Ingrese el segundo número: ")
+    Leer num2
+    Escribir("Ingrese el tercer número: ")
+    Leer num3
+
+    menor <- num1
+
+    SI num2 < menor ENTONCES
+        menor <- num2
+    FINSI
+
+    SI num3 < menor ENTONCES
+        menor <- num3
+    FINSI
+
+    Escribir("")
+    Escribir("El menor de los tres números ingresados es: ", menor)
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

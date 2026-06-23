@@ -1,0 +1,26 @@
+EJERCICIO 27 - Pseudocódigo
+===========================
+
+variables
+  n, i como ENTERO
+
+INICIO
+    Escribir("=== Ejercicio 27: Mostrar n números pares ===")
+    Escribir("")
+    Escribir("Ingrese la cantidad de números pares a mostrar: ")
+    Leer n
+
+    SI n <= 0 ENTONCES
+        Escribir("ERROR: El número debe ser mayor a 0.")
+    SINO
+        Escribir("")
+        Escribir("Los primeros ", n, " números pares son:")
+        PARA i <- 1 HASTA n CON PASO 1 HACER
+            Escribir(i * 2)
+        FINPARA
+    FINSI
+
+    Escribir("")
+    Escribir("Presione Enter para finalizar...")
+    Leer
+FIN

@@ -1,0 +1,56 @@
+EJERCICIO 35 - Análisis Preliminar
+==================================
+
+Enunciado:
+  El domingo de Pascua es el primer domingo después de la primera luna llena
+  posterior al equinoccio de primavera. Se determina con el algoritmo de Gauss:
+
+    A = año MOD 19
+    B = año MOD 4
+    C = año MOD 7
+    D = (19 × A + 24) MOD 30
+    E = (2 × B + 4 × C + 6 × D + 5) MOD 7
+    N = 22 + D + E
+
+  Si N <= 31 -> Pascua cae en MARZO el día N
+  Si N >  31 -> Pascua cae en ABRIL  el día N - 31
+
+  Construir un programa que determine la fecha del Domingo de Pascua
+  para un año ingresado por el usuario.
+
+
+Datos de Entrada
+----------------
+  - anio (ENTERO): año para el cual se quiere calcular el Domingo de Pascua.
+
+
+Datos de Salida
+---------------
+  - dia (ENTERO): día del mes en que cae el Domingo de Pascua.
+  - mes (ENTERO): mes (3 = Marzo, 4 = Abril) en que cae el Domingo de Pascua.
+
+
+Variables
+---------
+  - anio (ENTERO): año ingresado por el usuario.
+  - dia  (ENTERO): día resultante del cálculo.
+  - mes  (ENTERO): mes resultante (3 o 4).
+
+
+Módulos
+-------
+  - CalcularPascua(yr: ENTERO; var mes: ENTERO): ENTERO
+      Función que aplica el algoritmo de Gauss y retorna el día del Domingo
+      de Pascua. Asigna el mes mediante el parámetro de salida (var).
+
+      Variables internas: A, B, C, D, E, N (todos ENTERO).
+
+      Correcciones especiales del algoritmo de Gauss:
+        - Si N = 57 -> N = 50  (caso especial 26 Abril -> 19 Abril)
+        - Si D = 28, E = 6 y A > 10 -> N = N - 7
+
+
+Aclaraciones
+------------
+  - El algoritmo de Gauss es válido para el calendario gregoriano (desde 1582).
+  - Se valida que el año ingresado sea >= 1582.

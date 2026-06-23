@@ -1,0 +1,61 @@
+EJERCICIO 35 - Pseudocódigo
+===========================
+
+función CalcularPascua(yr: ENTERO; var mes: ENTERO): ENTERO
+  variables
+    A, B, C, D, E, N como ENTERO
+  INICIO
+    A = yr MOD 19
+    B = yr MOD 4
+    C = yr MOD 7
+    D = (19 * A + 24) MOD 30
+    E = (2 * B + 4 * C + 6 * D + 5) MOD 7
+    N = 22 + D + E
+
+    { Correcciones especiales del algoritmo de Gauss }
+    SI N = 57 ENTONCES
+      N = 50
+    FIN SI
+    SI (D = 28) Y (E = 6) Y (A > 10) ENTONCES
+      N = N - 7
+    FIN SI
+
+    SI N <= 31 ENTONCES
+      mes = 3
+      Retornar N
+    SINO
+      mes = 4
+      Retornar N - 31
+    FIN SI
+  FIN
+
+variables
+  anio como ENTERO
+  dia  como ENTERO
+  mes  como ENTERO
+
+INICIO
+  Escribir("=== Ejercicio 35: Domingo de Pascua ===")
+  Escribir("")
+
+  REPETIR
+    Escribir("Ingrese el año (>= 1582): ")
+    Leer(anio)
+    SI anio < 1582 ENTONCES
+      Escribir("Error: el año debe ser 1582 o posterior.")
+    FIN SI
+  HASTA QUE anio >= 1582
+
+  dia = CalcularPascua(anio, mes)
+
+  Escribir("")
+  Escribir("El Domingo de Pascua del año ", anio, " cae el:")
+  SI mes = 3 ENTONCES
+    Escribir("  ", dia, " de Marzo")
+  SINO
+    Escribir("  ", dia, " de Abril")
+  FIN SI
+
+  Escribir("")
+  Escribir("Presione Enter para finalizar...")
+FIN

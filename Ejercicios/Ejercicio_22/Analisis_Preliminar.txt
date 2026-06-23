@@ -1,0 +1,46 @@
+EJERCICIO 22 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir y ejecutar un programa que simule una calculadora simple. Lee el operando 1,
+  el operador y el operando 2. Según el operador ingresado, imprimir el resultado de
+  adición, sustracción, producto, cociente y resto. Utilizar la sentencia SEGÚN-CASO.
+
+
+Datos de Entrada
+----------------
+  - op1 (ENTERO): primer operando numérico.
+  - operador (CARACTER): operador aritmético ('+', '-', '*', '/', '%').
+  - op2 (ENTERO): segundo operando numérico.
+
+
+Info de salida
+--------------
+  - El resultado de la operación correspondiente (como valor numérico).
+  - Mensaje de error si se intenta dividir por cero (para cociente y resto).
+  - Mensaje de error si el operador ingresado no es válido.
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el primer operando (op1).
+  2. Solicitar e ingresar el operador (operador).
+  3. Solicitar e ingresar el segundo operando (op2).
+  4. Utilizar una estructura condicional múltiple (SEGÚN-CASO) para evaluar el 'operador':
+     - Caso '+': Mostrar resultado de op1 + op2.
+     - Caso '-': Mostrar resultado de op1 - op2.
+     - Caso '*': Mostrar resultado de op1 * op2.
+     - Caso '/':
+         * Si op2 = 0 entonces mostrar error de división por cero.
+         * Si no, mostrar resultado de op1 / op2 (división real).
+     - Caso '%':
+         * Si op2 = 0 entonces mostrar error de módulo por cero.
+         * Si no, mostrar resultado de op1 MOD op2 (resto).
+     - Caso Contrario:
+         * Mostrar mensaje de operador no válido.
+
+
+VARS
+----
+  op1, op2 : ENTERO
+  operador : CARACTER

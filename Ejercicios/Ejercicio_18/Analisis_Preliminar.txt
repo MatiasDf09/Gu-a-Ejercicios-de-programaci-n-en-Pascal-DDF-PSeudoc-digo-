@@ -1,0 +1,45 @@
+EJERCICIO 18 - Análisis Preliminar
+==================================
+
+Enunciado:
+  Escribir un algoritmo que muestre la calificación correspondiente a una nota:
+  - Entre 0 y 6: Suspenso
+  - Entre 6 (inclusive) y 8: Aprobado
+  - Entre 8 (inclusive) y 9: Distinguido
+  - Entre 9 (inclusive) y 10: Sobresaliente
+  - 10: Matrícula de Honor
+
+
+Datos de Entrada
+----------------
+  - nota (REAL): calificación numérica ingresada por el usuario (rango válido de 0 a 10)
+
+
+Info de salida
+--------------
+  - Mensaje que indica la calificación cualitativa obtenida:
+    * "Suspenso"
+    * "Aprobado"
+    * "Distinguido"
+    * "Sobresaliente"
+    * "Matrícula de Honor"
+  - Mensaje de error si la nota no se encuentra en el rango [0, 10]
+
+
+Proceso
+-------
+  1. Solicitar e ingresar el valor de 'nota'
+  2. Validar el rango de la nota:
+     - Si nota < 0 o nota > 10 entonces:
+       Mostrar mensaje "Error: La nota ingresada no es válida. Debe estar entre 0 y 10."
+     - Si no (nota es válida):
+       - Si nota >= 0 y nota < 6 entonces Mostrar "Calificación: Suspenso"
+       - Si nota >= 6 y nota < 8 entonces Mostrar "Calificación: Aprobado"
+       - Si nota >= 8 y nota < 9 entonces Mostrar "Calificación: Distinguido"
+       - Si nota >= 9 y nota < 10 entonces Mostrar "Calificación: Sobresaliente"
+       - Si nota = 10 entonces Mostrar "Calificación: Matrícula de Honor"
+
+
+VARS
+----
+  nota : REAL
